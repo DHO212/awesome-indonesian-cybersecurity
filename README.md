@@ -2,6 +2,7 @@ Awesome Indonesian Cybersecurity
 =================================
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Last Updated](https://img.shields.io/badge/last%20updated-2026-11-30-blue.svg)](https://github.com/DHO212/awesome-indonesian-cybersecurity)
 [![Last Updated](https://img.shields.io/badge/last%20updated-2026-11-23-blue.svg)](https://github.com/DHO212/awesome-indonesian-cybersecurity)
 [![Last Updated](https://img.shields.io/badge/last%20updated-2026-11-16-blue.svg)](https://github.com/DHO212/awesome-indonesian-cybersecurity)
 [![Last Updated](https://img.shields.io/badge/last%20updated-2026-11-09-blue.svg)](https://github.com/DHO212/awesome-indonesian-cybersecurity)
@@ -109,12 +110,15 @@ To the extent possible under law, the contributors have waived all copyright and
 
 ---
 
+
+---
+
 <!-- WEEKLY_STATS_START -->
 ## 📊 Weekly Stats
 
 | Metric | Value |
 |--------|-------|
 | Total Links | **337** |
-| Last Updated | **2026-11-23** |
+| Last Updated | **2026-11-30** |
 | Maintained By | [GitHub Actions](https://github.com/DHO212/awesome-indonesian-cybersecurity/actions) |
 <!-- WEEKLY_STATS_END -->
